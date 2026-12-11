@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@electric-sql/pglite':
-        specifier: ^0.6.3
-        version: 0.6.3
       '@neondatabase/serverless':
         specifier: ^1.2.2
         version: 1.2.2
@@ -25,9 +22,6 @@ importers:
         version: 8.23.2
 
 packages:
-
-  '@electric-sql/pglite@0.6.3':
-    resolution: {integrity: sha512-iTCYXXUbH81ZxLZ2A79/pOSpVfPlP2lzxmWSCKTfvI6C6MoXuouHPl/PJwSPbvdq9YzJX+Vqp0SmsmykrUAYOQ==}
 
   '@neondatabase/serverless@1.2.2':
     resolution: {integrity: sha512-Zkq+/V9o34IKntqe8c0JMjxQ+MLF/t695x4IXHMKchHk/rn8rqpC1oZ3qouh1UFMDr/nRlrCtSlcsaxTmeclJg==}
@@ -144,8 +138,6 @@ packages:
     engines: {node: '>=0.4'}
 
 snapshots:
-
-  '@electric-sql/pglite@0.6.3': {}
 
   '@neondatabase/serverless@1.2.2': {}
 

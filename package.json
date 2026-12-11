@@ -12,7 +12,6 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@electric-sql/pglite": "^0.6.3",
     "@neondatabase/serverless": "^1.2.2",
     "pg": "^8.23.1",
     "redis": "^6.4.0",
