@@ -1,11 +1,12 @@
 {
-  "name": "galaxia-festival-site",
+  "name": "inspiron-festival-site",
   "version": "1.0.0",
   "description": "Responsive festival website with admin dashboard and local JSON database",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "check-payments": "node scripts/check-payments.js"
   },
   "engines": {
     "node": ">=18"

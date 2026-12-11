@@ -3,3 +3,5 @@ node_modules/
 .env.*
 !.env.example
 sessions/
+data/payments-local/
+data/payments.sqlite*
