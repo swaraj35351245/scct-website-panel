@@ -1,6 +1,6 @@
-# Galaxia i-Fest website
+# Inspiron Fest website
 
-A responsive Node.js website for Galaxia i-Fest with a local JSON database, admin dashboard, event-specific registration forms, a separate Core Members page, and optional Google Sheets sync.
+A responsive Node.js website for Inspiron Fest with a local JSON database, admin dashboard, event-specific registration forms, a separate Core Members page, and optional Google Sheets sync.
 
 ## Requirements
 
@@ -10,7 +10,7 @@ A responsive Node.js website for Galaxia i-Fest with a local JSON database, admi
 ## Run locally
 
 1. Extract the ZIP.
-2. Open the `galaxia-node-site` folder in a terminal.
+2. Open the `inspiron-node-site` folder in a terminal.
 3. Run `npm start`.
 4. Open `http://localhost:3000`.
 5. Admin: `http://localhost:3000/admin`.
@@ -37,7 +37,7 @@ The project includes `google-sheets/Code.gs`.
 1. Create a Google Sheet.
 2. In the sheet, open **Extensions → Apps Script**.
 3. Replace the editor contents with `google-sheets/Code.gs` from this project and save.
-4. In Apps Script **Project Settings → Script Properties**, add `GALAXIA_TOKEN` and set it to a long random value. Keep it private.
+4. In Apps Script **Project Settings → Script Properties**, add `INSPIRON_TOKEN` and set it to a long random value. Keep it private.
 5. Deploy as a **Web app**, choose **Execute as: Me**, and choose an access option allowed by your Google account / Workspace policy. The endpoint checks the token before writing.
 6. Copy the deployed Web App URL.
 7. In the website admin, open **Website & Google Sheets**, paste the Web App URL and the exact same token, then save.

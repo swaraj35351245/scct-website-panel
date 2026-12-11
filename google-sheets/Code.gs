@@ -1,10 +1,10 @@
 function doGet(e) {
-  const expected=PropertiesService.getScriptProperties().getProperty('GALAXIA_TOKEN');
+  const expected=PropertiesService.getScriptProperties().getProperty('INSPIRON_TOKEN');
   const supplied=e&&e.parameter?e.parameter.token:'';
   return reply(expected&&supplied===expected?{ok:true}:{ok:false,error:'Unauthorized'});
 }
 function doPost(e) {
-  const expected = PropertiesService.getScriptProperties().getProperty('GALAXIA_TOKEN');
+  const expected = PropertiesService.getScriptProperties().getProperty('INSPIRON_TOKEN');
   const supplied = e && e.parameter ? e.parameter.token : '';
   if (!expected || supplied !== expected) return reply({ok:false,error:'Unauthorized'});
   const lock = LockService.getScriptLock();
